@@ -1,0 +1,11 @@
+"""Collection name constants for the MongoDB database."""
+
+USERS = "users"
+PRODUCTS = "products"
+PURCHASES = "purchases"
+SALES = "sales"
+EXPENSES = "expenses"
+STOCK_MOVEMENTS = "stock_movements"
+AUDIT_LOGS = "audit_logs"
+SUPPLIERS = "suppliers"
+CUSTOMERS = "customers"
